@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeuroScan AI</title>
+<style>
+  :root {
+    --ink: #17212b;
+    --muted: #5b6875;
+    --line: #d5dde5;
+    --bg: #f5f8fa;
+    --panel: #ffffff;
+    --accent: #0f6b8a;
+    --warn-bg: #fff4e0;
+    --warn-line: #e0a53a;
+    --err: #a4262c;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 0 0 12px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 20px; margin-bottom: 20px; }
+  .notice { background: var(--warn-bg); border-left: 4px solid var(--warn-line); padding: 10px 14px; margin-bottom: 20px; font-size: .95rem; }
+  .error { color: var(--err); font-weight: 600; margin: 0 0 12px; }
+  button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 4px; padding: 9px 18px; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: wait; }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #7ab8cf; outline-offset: 2px; }
+  input[type=file], input[type=text] { font: inherit; }
+  .upload { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .result-top { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+  .result-top img { max-width: 100%; width: 560px; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+  .result-side { flex: 1 1 240px; min-width: 240px; }
+  .label { font-size: 1.5rem; font-weight: 700; margin: 0 0 12px; }
+  .bar-row { display: grid; grid-template-columns: 100px 1fr 48px; gap: 8px; align-items: center; margin-bottom: 6px; font-size: .95rem; }
+  .bar { background: #e6edf2; height: 12px; border-radius: 2px; overflow: hidden; }
+  .bar span { display: block; height: 100%; background: var(--accent); }
+  .caption { color: var(--muted); font-size: .9rem; margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  a { color: var(--accent); }
+  #chatlog { min-height: 60px; max-height: 280px; overflow-y: auto; margin-bottom: 12px; }
+  .msg { margin: 0 0 8px; padding: 8px 12px; border-radius: 4px; background: #eef3f6; }
+  .msg.you { background: #dcecf3; }
+  .chatform { display: flex; gap: 8px; }
+  .chatform input { flex: 1; padding: 8px 10px; border: 1px solid var(--line); border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>NeuroScan AI</h1>
+  <p class="sub">Upload a brain MRI image to see which of four classes the model picks, and which area influenced it.</p>
+
+  <div class="notice">
+    Research demo only. This is not a medical diagnosis. Please show the original scan to a radiologist or doctor.
+  </div>
+
+  <section>
+    <h2>Upload a scan</h2>
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    <form method="post" enctype="multipart/form-data" class="upload" id="uploadform">
+      <input type="file" name="image" accept="image/*" required>
+      <button type="submit" id="analysebtn">Analyse scan</button>
+    </form>
+    <p class="caption">JPG or PNG, up to 10 MB. Only brain MRI images give meaningful results.</p>
+  </section>
+
+  {% if r %}
+  <section>
+    <h2>Result for scan #{{ r.id }}</h2>
+    <div class="result-top">
+      <div>
+        <img src="data:image/png;base64,{{ r.image }}" alt="Left: original MRI. Right: heatmap of the area that influenced the model.">
+        <p class="caption">Left: your MRI. Right: area that influenced the model. This is not a tumor outline.</p>
+      </div>
+      <div class="result-side">
+        <p class="label">{{ r.label }}</p>
+        {% for name, p in r.probs.items() %}
+        <div class="bar-row">
+          <span>{{ name }}</span>
+          <div class="bar"><span style="width: {{ '%.1f'|format(p * 100) }}%"></span></div>
+          <span>{{ '%.0f'|format(p * 100) }}%</span>
+        </div>
+        {% endfor %}
+        <p class="caption">Scores show how strongly the model leans toward each class. They are not the chance that you have a condition.</p>
+        <p><a href="{{ url_for('report', sid=r.id) }}">Download PDF report</a></p>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section>
+    <h2>Recent scans</h2>
+    {% if history %}
+    <table>
+      <thead><tr><th>#</th><th>Time</th><th>Model output</th><th>Score</th><th>Report</th></tr></thead>
+      <tbody>
+        {% for h in history %}
+        <tr>
+          <td>{{ h[0] }}</td>
+          <td>{{ h[1] }}</td>
+          <td>{{ h[2] }}</td>
+          <td>{{ '%.0f'|format(h[3] * 100) }}%</td>
+          <td><a href="{{ url_for('report', sid=h[0]) }}">PDF</a></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% else %}
+    <p class="caption">No scans yet. Upload one above to start the history.</p>
+    {% endif %}
+  </section>
+
+  <section>
+    <h2>Ask about MRI terms</h2>
+    <div id="chatlog" aria-live="polite"></div>
+    <form class="chatform" id="chatform">
+      <input type="text" id="q" maxlength="500" placeholder="For example: what is a meningioma?" aria-label="Your question" required>
+      <button type="submit" id="askbtn">Ask</button>
+    </form>
+    <p class="caption">The assistant explains terms in simple words. It cannot diagnose or give treatment advice.</p>
+  </section>
+</main>
+
+<script>
+  document.getElementById("uploadform").addEventListener("submit", function () {
+    var b = document.getElementById("analysebtn");
+    b.disabled = true; b.textContent = "Analysing...";
+  });
+
+  var log = document.getElementById("chatlog");
+  function add(text, who) {
+    var p = document.createElement("p");
+    p.className = "msg " + who;
+    p.textContent = text;
+    log.appendChild(p);
+    log.scrollTop = log.scrollHeight;
+  }
+
+  document.getElementById("chatform").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var input = document.getElementById("q");
+    var btn = document.getElementById("askbtn");
+    var q = input.value.trim();
+    if (!q) return;
+    add(q, "you");
+    input.value = "";
+    btn.disabled = true;
+    fetch("/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ q: q })
+    })
+      .then(function (res) { return res.json(); })
+      .then(function (data) { add(data.reply, "bot"); })
+      .catch(function () { add("Could not reach the server. Try again.", "bot"); })
+      .finally(function () { btn.disabled = false; });
+  });
+</script>
+</body>
+</html>

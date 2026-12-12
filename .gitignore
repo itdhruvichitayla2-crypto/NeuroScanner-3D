@@ -1,0 +1,4 @@
+venv/
+model.pth
+history.db
+__pycache__/
