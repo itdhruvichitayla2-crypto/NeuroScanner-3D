@@ -1,3 +1,4 @@
+
 __pycache__/
 *.pyc
 .venv/
@@ -6,5 +7,7 @@ venv/
 *.sqlite3
 storage/
 models/*.pth
+model.pth
+history.db
 datasets/
 *.log
