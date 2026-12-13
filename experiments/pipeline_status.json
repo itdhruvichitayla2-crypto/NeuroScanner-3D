@@ -1,0 +1,14 @@
+{
+    "project": "NeuroScan AI",
+    "total_images": 40,
+    "total_approved_masks": 0,
+    "split_counts": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+    },
+    "checkpoint_available": false,
+    "training_ready": false,
+    "evaluation_ready": false,
+    "prediction_ready": false
+}

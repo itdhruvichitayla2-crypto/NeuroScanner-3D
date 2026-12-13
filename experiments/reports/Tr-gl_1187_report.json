@@ -1,0 +1,579 @@
+{
+    "report_title": "NeuroScan AI Experimental Mask Report",
+    "category": "glioma",
+    "image_name": "Tr-gl_1187",
+    "generated_at": "2026-12-13T11:00:02",
+    "status": "EXPERIMENTAL MASK ANALYSIS",
+    "model_status": "UNTRAINED",
+    "mask_source": "Experimental annotation",
+    "image_dimensions": {
+        "width": 512,
+        "height": 512
+    },
+    "total_pixels": 262144,
+    "segmented_pixels": 21037,
+    "segmented_area_percentage": 8.02,
+    "connected_regions": 93,
+    "regions": [
+        {
+            "region": 1,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 2,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 3,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 4,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 5,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 6,
+            "area_pixels": 233,
+            "width_pixels": 19,
+            "height_pixels": 18
+        },
+        {
+            "region": 7,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 8,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 9,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 10,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 11,
+            "area_pixels": 150,
+            "width_pixels": 18,
+            "height_pixels": 12
+        },
+        {
+            "region": 12,
+            "area_pixels": 162,
+            "width_pixels": 15,
+            "height_pixels": 21
+        },
+        {
+            "region": 13,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 14,
+            "area_pixels": 280,
+            "width_pixels": 21,
+            "height_pixels": 28
+        },
+        {
+            "region": 15,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 16,
+            "area_pixels": 159,
+            "width_pixels": 19,
+            "height_pixels": 12
+        },
+        {
+            "region": 17,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 18,
+            "area_pixels": 211,
+            "width_pixels": 19,
+            "height_pixels": 22
+        },
+        {
+            "region": 19,
+            "area_pixels": 160,
+            "width_pixels": 13,
+            "height_pixels": 20
+        },
+        {
+            "region": 20,
+            "area_pixels": 287,
+            "width_pixels": 26,
+            "height_pixels": 30
+        },
+        {
+            "region": 21,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 22,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 23,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 24,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 25,
+            "area_pixels": 46,
+            "width_pixels": 6,
+            "height_pixels": 11
+        },
+        {
+            "region": 26,
+            "area_pixels": 256,
+            "width_pixels": 20,
+            "height_pixels": 22
+        },
+        {
+            "region": 27,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 28,
+            "area_pixels": 162,
+            "width_pixels": 14,
+            "height_pixels": 21
+        },
+        {
+            "region": 29,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 30,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 31,
+            "area_pixels": 138,
+            "width_pixels": 16,
+            "height_pixels": 14
+        },
+        {
+            "region": 32,
+            "area_pixels": 1752,
+            "width_pixels": 59,
+            "height_pixels": 118
+        },
+        {
+            "region": 33,
+            "area_pixels": 225,
+            "width_pixels": 19,
+            "height_pixels": 23
+        },
+        {
+            "region": 34,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 35,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 36,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 37,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 38,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 39,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 40,
+            "area_pixels": 158,
+            "width_pixels": 18,
+            "height_pixels": 17
+        },
+        {
+            "region": 41,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 42,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 43,
+            "area_pixels": 1107,
+            "width_pixels": 71,
+            "height_pixels": 48
+        },
+        {
+            "region": 44,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 45,
+            "area_pixels": 46,
+            "width_pixels": 6,
+            "height_pixels": 11
+        },
+        {
+            "region": 46,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 47,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 48,
+            "area_pixels": 110,
+            "width_pixels": 14,
+            "height_pixels": 11
+        },
+        {
+            "region": 49,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 50,
+            "area_pixels": 46,
+            "width_pixels": 6,
+            "height_pixels": 11
+        },
+        {
+            "region": 51,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 52,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 53,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 54,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 55,
+            "area_pixels": 293,
+            "width_pixels": 27,
+            "height_pixels": 20
+        },
+        {
+            "region": 56,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 57,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 58,
+            "area_pixels": 55,
+            "width_pixels": 7,
+            "height_pixels": 11
+        },
+        {
+            "region": 59,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 60,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 61,
+            "area_pixels": 841,
+            "width_pixels": 37,
+            "height_pixels": 61
+        },
+        {
+            "region": 62,
+            "area_pixels": 458,
+            "width_pixels": 41,
+            "height_pixels": 28
+        },
+        {
+            "region": 63,
+            "area_pixels": 1120,
+            "width_pixels": 55,
+            "height_pixels": 42
+        },
+        {
+            "region": 64,
+            "area_pixels": 844,
+            "width_pixels": 31,
+            "height_pixels": 58
+        },
+        {
+            "region": 65,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 66,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 67,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 68,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 69,
+            "area_pixels": 411,
+            "width_pixels": 33,
+            "height_pixels": 31
+        },
+        {
+            "region": 70,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 71,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 72,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 73,
+            "area_pixels": 637,
+            "width_pixels": 29,
+            "height_pixels": 41
+        },
+        {
+            "region": 74,
+            "area_pixels": 2909,
+            "width_pixels": 84,
+            "height_pixels": 93
+        },
+        {
+            "region": 75,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 76,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 77,
+            "area_pixels": 384,
+            "width_pixels": 31,
+            "height_pixels": 29
+        },
+        {
+            "region": 78,
+            "area_pixels": 719,
+            "width_pixels": 24,
+            "height_pixels": 83
+        },
+        {
+            "region": 79,
+            "area_pixels": 229,
+            "width_pixels": 16,
+            "height_pixels": 28
+        },
+        {
+            "region": 80,
+            "area_pixels": 160,
+            "width_pixels": 11,
+            "height_pixels": 20
+        },
+        {
+            "region": 81,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 82,
+            "area_pixels": 241,
+            "width_pixels": 19,
+            "height_pixels": 23
+        },
+        {
+            "region": 83,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 84,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 85,
+            "area_pixels": 349,
+            "width_pixels": 22,
+            "height_pixels": 25
+        },
+        {
+            "region": 86,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 87,
+            "area_pixels": 221,
+            "width_pixels": 26,
+            "height_pixels": 15
+        },
+        {
+            "region": 88,
+            "area_pixels": 233,
+            "width_pixels": 23,
+            "height_pixels": 20
+        },
+        {
+            "region": 89,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 90,
+            "area_pixels": 610,
+            "width_pixels": 59,
+            "height_pixels": 23
+        },
+        {
+            "region": 91,
+            "area_pixels": 81,
+            "width_pixels": 11,
+            "height_pixels": 11
+        },
+        {
+            "region": 92,
+            "area_pixels": 215,
+            "width_pixels": 27,
+            "height_pixels": 16
+        },
+        {
+            "region": 93,
+            "area_pixels": 46,
+            "width_pixels": 11,
+            "height_pixels": 6
+        }
+    ],
+    "overlay_file": "C:\\Users\\dhanu\\NeuroScan_AI\\experiments\\reports\\Tr-gl_1187_report_overlay.png",
+    "interpretation": "Measurements describe the experimental mask only. They do not establish tumour boundaries, diagnosis, or validated model predictions."
+}

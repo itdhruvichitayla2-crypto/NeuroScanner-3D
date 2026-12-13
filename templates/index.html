@@ -1,0 +1,12 @@
+<!doctype html><meta name="viewport" content="width=device-width, initial-scale=1"><title>NeuroScan AI</title>
+<style>body{font-family:system-ui;max-width:900px;margin:auto;padding:20px;background:#0f172a;color:#e2e8f0}
+section{background:#1e293b;padding:16px;border-radius:12px;margin:12px 0}img{width:100%}a{color:#7dd3fc}
+progress{width:200px}button,input{padding:8px;margin:4px 0}</style>
+<h1>NeuroScan AI</h1><p>Research prototype, not a medical diagnosis.</p>
+<section><form method="post" enctype="multipart/form-data"><input type="file" name="image" accept="image/*" required><button>Analyse</button></form>{{ error }}</section>
+{% if r %}<section><h2>✅ Report ready: {{ r.label }}</h2><img src="data:image/png;base64,{{ r.image }}" alt="MRI and heatmap">
+{% for c,p in r.probs.items() %}<div><progress value="{{ p }}"></progress> {{ c }} {{ '%.1f'|format(p*100) }}%</div>{% endfor %}
+<p><a href="/report/{{ r.id }}">⬇ Download PDF report</a></p></section>{% endif %}
+<section><h3>Ask about MRI terms</h3><input id="q" size="30"><button onclick="ask()">Ask</button><p id="a" style="white-space:pre-wrap"></p></section>
+<section><h3>History</h3>{% for h in history %}<div>{{ h[1] }} · {{ h[2] }} · <a href="/report/{{ h[0] }}">report</a></div>{% endfor %}</section>
+<script>async function ask(){a.textContent='Thinking…';const r=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:q.value})});a.textContent=(await r.json()).reply}</script>

@@ -1,0 +1,42 @@
+NEUROSCAN AI - DATASET SUMMARY
+==========================================
+
+Generated: 2026-12-13T11:00:02
+Model status: UNTRAINED
+
+Total images: 40
+Experimental masks: 2
+Approved masks: 0
+Missing approved masks: 40
+
+CATEGORY DETAILS
+------------------------------------------
+
+GLIOMA
+Images: 10
+Experimental masks: 2
+Approved masks: 0
+Missing approved masks: 10
+
+MENINGIOMA
+Images: 10
+Experimental masks: 0
+Approved masks: 0
+Missing approved masks: 10
+
+NOTUMOR
+Images: 10
+Experimental masks: 0
+Approved masks: 0
+Missing approved masks: 10
+
+PITUITARY
+Images: 10
+Experimental masks: 0
+Approved masks: 0
+Missing approved masks: 10
+
+TRAINING READINESS
+------------------------------------------
+Training ready: NO
+Code102 provides classification labels, not segmentation ground-truth masks. Experimental annotations are excluded from training.

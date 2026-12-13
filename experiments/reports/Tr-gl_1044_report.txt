@@ -1,0 +1,168 @@
+NEUROSCAN AI - EXPERIMENTAL MASK REPORT
+==========================================
+
+Category: glioma
+Image: Tr-gl_1044
+Status: EXPERIMENTAL MASK ANALYSIS
+Model: UNTRAINED
+
+Image dimensions: 512 x 512
+Total pixels: 262144
+Segmented pixels: 21049
+Mask area: 8.03%
+Connected regions: 149
+
+REGION DETAILS
+------------------------------
+Region 1: 46 pixels, 11 x 6 pixels
+Region 2: 122 pixels, 15 x 14 pixels
+Region 3: 57 pixels, 13 x 6 pixels
+Region 4: 90 pixels, 20 x 6 pixels
+Region 5: 219 pixels, 45 x 6 pixels
+Region 6: 81 pixels, 11 x 11 pixels
+Region 7: 81 pixels, 11 x 11 pixels
+Region 8: 81 pixels, 11 x 11 pixels
+Region 9: 81 pixels, 11 x 11 pixels
+Region 10: 81 pixels, 11 x 11 pixels
+Region 11: 81 pixels, 11 x 11 pixels
+Region 12: 81 pixels, 11 x 11 pixels
+Region 13: 81 pixels, 11 x 11 pixels
+Region 14: 147 pixels, 17 x 15 pixels
+Region 15: 81 pixels, 11 x 11 pixels
+Region 16: 142 pixels, 15 x 16 pixels
+Region 17: 424 pixels, 36 x 27 pixels
+Region 18: 81 pixels, 11 x 11 pixels
+Region 19: 81 pixels, 11 x 11 pixels
+Region 20: 130 pixels, 16 x 12 pixels
+Region 21: 81 pixels, 11 x 11 pixels
+Region 22: 81 pixels, 11 x 11 pixels
+Region 23: 81 pixels, 11 x 11 pixels
+Region 24: 199 pixels, 15 x 23 pixels
+Region 25: 81 pixels, 11 x 11 pixels
+Region 26: 81 pixels, 11 x 11 pixels
+Region 27: 81 pixels, 11 x 11 pixels
+Region 28: 81 pixels, 11 x 11 pixels
+Region 29: 81 pixels, 11 x 11 pixels
+Region 30: 81 pixels, 11 x 11 pixels
+Region 31: 81 pixels, 11 x 11 pixels
+Region 32: 81 pixels, 11 x 11 pixels
+Region 33: 299 pixels, 17 x 34 pixels
+Region 34: 81 pixels, 11 x 11 pixels
+Region 35: 81 pixels, 11 x 11 pixels
+Region 36: 81 pixels, 11 x 11 pixels
+Region 37: 81 pixels, 11 x 11 pixels
+Region 38: 81 pixels, 11 x 11 pixels
+Region 39: 81 pixels, 11 x 11 pixels
+Region 40: 227 pixels, 19 x 25 pixels
+Region 41: 81 pixels, 11 x 11 pixels
+Region 42: 81 pixels, 11 x 11 pixels
+Region 43: 81 pixels, 11 x 11 pixels
+Region 44: 162 pixels, 21 x 13 pixels
+Region 45: 81 pixels, 11 x 11 pixels
+Region 46: 81 pixels, 11 x 11 pixels
+Region 47: 46 pixels, 6 x 11 pixels
+Region 48: 81 pixels, 11 x 11 pixels
+Region 49: 81 pixels, 11 x 11 pixels
+Region 50: 268 pixels, 21 x 31 pixels
+Region 51: 81 pixels, 11 x 11 pixels
+Region 52: 81 pixels, 11 x 11 pixels
+Region 53: 81 pixels, 11 x 11 pixels
+Region 54: 81 pixels, 11 x 11 pixels
+Region 55: 826 pixels, 17 x 80 pixels
+Region 56: 81 pixels, 11 x 11 pixels
+Region 57: 81 pixels, 11 x 11 pixels
+Region 58: 162 pixels, 22 x 11 pixels
+Region 59: 81 pixels, 11 x 11 pixels
+Region 60: 81 pixels, 11 x 11 pixels
+Region 61: 81 pixels, 11 x 11 pixels
+Region 62: 81 pixels, 11 x 11 pixels
+Region 63: 81 pixels, 11 x 11 pixels
+Region 64: 81 pixels, 11 x 11 pixels
+Region 65: 81 pixels, 11 x 11 pixels
+Region 66: 433 pixels, 28 x 31 pixels
+Region 67: 81 pixels, 11 x 11 pixels
+Region 68: 81 pixels, 11 x 11 pixels
+Region 69: 81 pixels, 11 x 11 pixels
+Region 70: 81 pixels, 11 x 11 pixels
+Region 71: 243 pixels, 17 x 29 pixels
+Region 72: 81 pixels, 11 x 11 pixels
+Region 73: 161 pixels, 17 x 19 pixels
+Region 74: 81 pixels, 11 x 11 pixels
+Region 75: 81 pixels, 11 x 11 pixels
+Region 76: 81 pixels, 11 x 11 pixels
+Region 77: 81 pixels, 11 x 11 pixels
+Region 78: 81 pixels, 11 x 11 pixels
+Region 79: 195 pixels, 15 x 22 pixels
+Region 80: 81 pixels, 11 x 11 pixels
+Region 81: 112 pixels, 12 x 14 pixels
+Region 82: 162 pixels, 17 x 20 pixels
+Region 83: 81 pixels, 11 x 11 pixels
+Region 84: 130 pixels, 15 x 14 pixels
+Region 85: 205 pixels, 21 x 19 pixels
+Region 86: 110 pixels, 11 x 14 pixels
+Region 87: 1451 pixels, 40 x 82 pixels
+Region 88: 652 pixels, 32 x 55 pixels
+Region 89: 81 pixels, 11 x 11 pixels
+Region 90: 81 pixels, 11 x 11 pixels
+Region 91: 81 pixels, 11 x 11 pixels
+Region 92: 81 pixels, 11 x 11 pixels
+Region 93: 259 pixels, 31 x 13 pixels
+Region 94: 184 pixels, 18 x 19 pixels
+Region 95: 81 pixels, 11 x 11 pixels
+Region 96: 320 pixels, 14 x 39 pixels
+Region 97: 81 pixels, 11 x 11 pixels
+Region 98: 81 pixels, 11 x 11 pixels
+Region 99: 698 pixels, 26 x 54 pixels
+Region 100: 292 pixels, 6 x 59 pixels
+Region 101: 81 pixels, 11 x 11 pixels
+Region 102: 81 pixels, 11 x 11 pixels
+Region 103: 160 pixels, 16 x 19 pixels
+Region 104: 81 pixels, 11 x 11 pixels
+Region 105: 81 pixels, 11 x 11 pixels
+Region 106: 81 pixels, 11 x 11 pixels
+Region 107: 81 pixels, 11 x 11 pixels
+Region 108: 81 pixels, 11 x 11 pixels
+Region 109: 81 pixels, 11 x 11 pixels
+Region 110: 208 pixels, 21 x 20 pixels
+Region 111: 81 pixels, 11 x 11 pixels
+Region 112: 160 pixels, 20 x 14 pixels
+Region 113: 81 pixels, 11 x 11 pixels
+Region 114: 81 pixels, 11 x 11 pixels
+Region 115: 81 pixels, 11 x 11 pixels
+Region 116: 111 pixels, 13 x 13 pixels
+Region 117: 82 pixels, 6 x 18 pixels
+Region 118: 81 pixels, 11 x 11 pixels
+Region 119: 231 pixels, 17 x 27 pixels
+Region 120: 104 pixels, 13 x 12 pixels
+Region 121: 81 pixels, 11 x 11 pixels
+Region 122: 241 pixels, 23 x 17 pixels
+Region 123: 81 pixels, 11 x 11 pixels
+Region 124: 81 pixels, 11 x 11 pixels
+Region 125: 81 pixels, 11 x 11 pixels
+Region 126: 81 pixels, 11 x 11 pixels
+Region 127: 81 pixels, 11 x 11 pixels
+Region 128: 155 pixels, 17 x 17 pixels
+Region 129: 117 pixels, 6 x 25 pixels
+Region 130: 160 pixels, 16 x 19 pixels
+Region 131: 81 pixels, 11 x 11 pixels
+Region 132: 81 pixels, 11 x 11 pixels
+Region 133: 81 pixels, 11 x 11 pixels
+Region 134: 155 pixels, 17 x 17 pixels
+Region 135: 232 pixels, 26 x 20 pixels
+Region 136: 407 pixels, 18 x 38 pixels
+Region 137: 382 pixels, 24 x 33 pixels
+Region 138: 455 pixels, 37 x 58 pixels
+Region 139: 81 pixels, 11 x 11 pixels
+Region 140: 81 pixels, 11 x 11 pixels
+Region 141: 81 pixels, 11 x 11 pixels
+Region 142: 81 pixels, 11 x 11 pixels
+Region 143: 81 pixels, 11 x 11 pixels
+Region 144: 81 pixels, 11 x 11 pixels
+Region 145: 235 pixels, 28 x 18 pixels
+Region 146: 241 pixels, 36 x 14 pixels
+Region 147: 46 pixels, 11 x 6 pixels
+Region 148: 173 pixels, 37 x 6 pixels
+Region 149: 126 pixels, 27 x 6 pixels
+
+IMPORTANT NOTICE
+Measurements describe the experimental mask only. They do not establish tumour boundaries, diagnosis, or validated model predictions.

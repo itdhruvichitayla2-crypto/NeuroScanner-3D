@@ -1,0 +1,38 @@
+{
+    "title": "NeuroScan AI Dataset Summary",
+    "generated_at": "2026-12-13T11:00:02",
+    "model_status": "UNTRAINED",
+    "dataset_source": "Code102 sample",
+    "categories": {
+        "glioma": {
+            "image_count": 10,
+            "experimental_masks": 2,
+            "approved_masks": 0,
+            "missing_approved_masks": 10
+        },
+        "meningioma": {
+            "image_count": 10,
+            "experimental_masks": 0,
+            "approved_masks": 0,
+            "missing_approved_masks": 10
+        },
+        "notumor": {
+            "image_count": 10,
+            "experimental_masks": 0,
+            "approved_masks": 0,
+            "missing_approved_masks": 10
+        },
+        "pituitary": {
+            "image_count": 10,
+            "experimental_masks": 0,
+            "approved_masks": 0,
+            "missing_approved_masks": 10
+        }
+    },
+    "total_images": 40,
+    "experimental_masks": 2,
+    "approved_masks": 0,
+    "missing_approved_masks": 40,
+    "training_ready": false,
+    "notice": "Code102 provides classification labels, not segmentation ground-truth masks. Experimental annotations are excluded from training."
+}

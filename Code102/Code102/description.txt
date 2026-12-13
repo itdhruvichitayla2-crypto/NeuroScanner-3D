@@ -1,0 +1,13 @@
+A brain tumor is an abnormal growth of cells within the brain. Due to the rigid structure of the skull, any abnormal growth can increase intracranial pressure and potentially lead to severe neurological damage. Early detection and accurate classification of brain tumors are critical for selecting appropriate treatment strategies and improving patient outcomes.
+
+This dataset is designed to support research in medical image analysis and deep learning–based brain tumor classification using MRI scans
+
+
+The dataset contains 7,200 human brain MRI images categorized into four classes:
+
+Glioma
+Meningioma
+Pituitary tumor
+No tumor
+
+The dataset is structured into training and testing sets with balanced class distributions.
